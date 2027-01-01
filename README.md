@@ -1,6 +1,33 @@
-# 💫 About Me:
-Hey there! 👋 I'm Sushmitha<br>🎓 2nd Year  Information Science Engineering Student.<br>💻 Aspiring Software Engineer passionate about building real-world applications.<br>🚀 Currently learning Java, Data Structures & Algorithms, Python, and Web Development.<br>🤖 Exploring Artificial Intelligence, Machine Learning, Generative AI and Agentic AI.<br>🌱 Focused on improving problem-solving skills and building projects .<br>🎯 Goal: Become a skilled Software Engineer and create technology that makes a difference.<br>✨ Learning, Building and Growing every day!
 
+<div align="center">
+
+# Hi there, I'm Sushmitha! 👋
+
+### Aspiring Software Engineer | Engineering Student
+
+*Learning • Building • Innovating*
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=550&lines=Aspiring+Software+Engineer;Learning+Java+%26+Data+Structures;Exploring+AI+%26+Machine+Learning;Building+Projects+Every+Day" alt="Typing SVG" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-ksushmitha448--alt-181717?style=for-the-badge&logo=github)](https://github.com/ksushmitha448-alt)
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+Hello! I'm Sushmitha, a second-year Information Science Engineering student with a passion for technology and software development.
+
+- 🎓 Currently pursuing Information Science Engineering.
+- 💻 Aspiring Software Engineer passionate about building real-world applications.
+- 🌱 Learning Java, Data Structures & Algorithms, Python and Web Development.
+- 🤖 Exploring Artificial Intelligence, Machine Learning, Generative AI and Agentic AI.
+- 🧠 Improving my problem-solving and programming skills.
+- 🚀 Interested in creating meaningful projects and learning new technologies.
+- ✨ Believe in consistent learning and continuous improvement.
+
+---
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Sushmitha-dev) 
