@@ -15,12 +15,9 @@
 
 ---
 
-- 🎓 Currently pursuing Information Science Engineering.
+- 🌱 Currently learning Web Development.
 - 💻 Aspiring Software Engineer passionate about building real-world applications.
-- 🌱 Learning Java, Data Structures & Algorithms, Python and Web Development.
 - 🤖 Exploring Artificial Intelligence, Machine Learning, Generative AI and Agentic AI.
-- 🧠 Improving my problem-solving and programming skills.
-- 🚀 Interested in creating meaningful projects and learning new technologies.
 - ✨ Believe in consistent learning and continuous improvement.
 
 ---
@@ -34,14 +31,5 @@
 ![](https://github-readme-stats.shion.dev/api?username=Sushmitha122007&theme=Light&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=Sushmitha122007&theme=Light&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Sushmitha122007&theme=Light&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Sushmitha122007&theme=midnight-purple&no-frame=false&no-bg=false&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Sushmitha122007&limit=5&theme=default&combine_all_yearly_contributions=true)
-
 ---
 [![](https://komarev.com/ghpvc/?username=Sushmitha122007&icon=0&color=1)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
