@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi there, I'm Sushmitha! 👋
+# Hi there👋, I'm Sushmitha
 
 ### Aspiring Software Engineer | Engineering Student
 
@@ -9,15 +9,11 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=550&lines=Aspiring+Software+Engineer;Learning+Java+%26+Data+Structures;Exploring+AI+%26+Machine+Learning;Building+Projects+Every+Day" alt="Typing SVG" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-ksushmitha448--alt-181717?style=for-the-badge&logo=github)](https://github.com/Sushmitha122007)
+[![GitHub](https://img.shields.io/badge/GitHub-Sushmitha122007-181717?style=for-the-badge&logo=github)](https://github.com/Sushmitha122007)
 
 </div>
 
 ---
-
-## 👩‍💻 About Me
-
-Hello! I'm Sushmitha, a second-year Information Science Engineering student with a passion for technology and software development.
 
 - 🎓 Currently pursuing Information Science Engineering.
 - 💻 Aspiring Software Engineer passionate about building real-world applications.
