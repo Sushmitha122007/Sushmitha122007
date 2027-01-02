@@ -7,7 +7,7 @@
 
 *Learning • Building • Innovating*
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=550&lines=Aspiring+Software+Engineer;Learning+Java+%26+Data+Structures;Exploring+AI+%26+Machine+Learning;Building+Projects+Every+Day" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=550&lines=Aspiring+Software+Engineer;Learning+Java+%26+Data+Structures;Exploring+AI+%26+Machine+Learning" alt="Typing SVG" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Sushmitha122007-181717?style=for-the-badge&logo=github)](https://github.com/Sushmitha122007)
 
@@ -32,4 +32,5 @@
 ![](https://streak-stats.demolab.com/?user=Sushmitha122007&theme=Light&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Sushmitha122007&theme=Light&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 ---
-[![](https://komarev.com/ghpvc/?username=Sushmitha122007&icon=0&color=1)](https://visitcount.itsvg.in)
+![Profile Views](https://komarev.com/ghpvc/?username=Sushmitha122007&label=Profile%20Views&color=0e75b6&style=flat)
+
